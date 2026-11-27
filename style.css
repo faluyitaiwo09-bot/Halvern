@@ -192,7 +192,10 @@ h3, h4 {
 .orange{
     color: var(--color-orange);
 }
-
+   .menu-checkbox {
+    position: absolute;
+    opacity: 0;
+}
 /* Hero */
 .hero-section {
     min-height: 650px;
@@ -525,10 +528,7 @@ h3, h4 {
     background: var(--color-navy);
 }
 
-    .menu-checkbox {
-    position: absolute;
-    opacity: 0;
-}
+ 
 
 
     .main-menu {
